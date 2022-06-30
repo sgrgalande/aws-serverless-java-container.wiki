@@ -1,1 +1,2 @@
-Welcome to the aws-serverless-java-container wiki!
+# Primitive Types
+1. String
